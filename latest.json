@@ -1,9 +1,9 @@
 {
-  "version": "0.1.27",
+  "version": "0.1.28",
   "min_supported_version": "0.1.0",
   "mandatory": true,
-  "download_url": "https://github.com/pvalerii-kh/ViewSync/releases/download/v0.1.27/ViewSync-0.1.27.zip",
-  "sha256": "ca5b68100b0dece935f9631ec38d77ed742d89227e7f16441f55a5f72c989cb1",
-  "notes": "Фікс запуску після оновлення (helper --apply). Розпакуйте zip повністю (_internal).",
-  "rev": 27
+  "download_url": "https://github.com/pvalerii-kh/ViewSync/releases/download/v0.1.28/ViewSync-0.1.28.zip",
+  "sha256": "95f7f6c164f2e7fc2acd5c7f2e393680a058ad9409e477d7c84db1350384df51",
+  "notes": "Р РѕР·РєР»Р°Рґ: Р»С–РјС–С‚ РіРѕРґРёРЅ С– СЃРєСЂС–РЅС–РІ Р·Р°РІР¶РґРё РІРёРґРЅРѕ. Р“Р°Р»РѕС‡РєР° СЃРєСЂС–РЅС–РІ СЂР°С…СѓС” С–РЅС‚РµСЂРІР°Р» Р· РїРѕР»СЏ, РЅРµ СЃС‚Р°СЂРёР№ 5 С…РІ.",
+  "rev": 28
 }
