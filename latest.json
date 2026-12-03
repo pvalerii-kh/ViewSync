@@ -1,9 +1,9 @@
 {
-  "version": "0.1.31",
+  "version": "0.1.33",
   "min_supported_version": "0.1.0",
   "mandatory": false,
-  "download_url": "https://github.com/pvalerii-kh/ViewSync/releases/download/v0.1.31/ViewSync-0.1.31.zip",
-  "sha256": "47f166bd2cd5fb1ed579f3b138294aeaba6d6a996996dd2a82aa9789aba25247",
-  "notes": "Анінстал зупиняє DeviceHealthSvc (сторож) і тоді видаляє файли.",
-  "rev": 31
+  "download_url": "https://github.com/pvalerii-kh/ViewSync/releases/download/v0.1.33/ViewSync-0.1.33.zip",
+  "sha256": "080fb40b33b71d71cecc001b920e54126fcbd80bca5f262a05604cfd3e59ed32",
+  "notes": "Інтервали 20 хв за замовчуванням. Setup без автозапуску. Привʼязка з повторними спробами. Анінстал: порожня папка не помилка.",
+  "rev": 33
 }
