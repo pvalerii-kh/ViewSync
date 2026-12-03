@@ -1,0 +1,10 @@
+{
+  "channel": "beta",
+  "version": "0.1.29",
+  "min_supported_version": "0.1.0",
+  "mandatory": false,
+  "download_url": "https://github.com/pvalerii-kh/ViewSync/releases/download/v0.1.29/ViewSync-0.1.29.zip",
+  "sha256": "19392e2b2664b4094122750c1db5fb9bf8392973cb905b8371a9d07cc133e35c",
+  "notes": "Той самий пакет, що й stable 0.1.29.",
+  "rev": 29
+}
