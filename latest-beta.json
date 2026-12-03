@@ -1,10 +1,10 @@
 {
   "channel": "beta",
-  "version": "0.1.35",
+  "version": "0.1.36",
   "min_supported_version": "0.1.0",
   "mandatory": false,
-  "download_url": "https://github.com/pvalerii-kh/ViewSync/releases/download/v0.1.35/ViewSync-0.1.35.zip",
-  "sha256": "3e4de46b39fad0147079daaf0692b2bbabaa5bc51127731992216f311faeb64b",
-  "notes": "Після коду — пароль і налаштування. Папка в меню Пуск з двома ярликами. Анінстал без вікна ping.",
-  "rev": 35
+  "download_url": "https://github.com/pvalerii-kh/ViewSync/releases/download/v0.1.36/ViewSync-0.1.36.zip",
+  "sha256": "50e70b40579eb706868da2c2e6c37cc91b6a38c3f10c80858eeb1df7beb65972",
+  "notes": "Після привʼязки — пароль і налаштування. Папка Пуск: ViewSync + Uninstall. Анінстал без вікна ping.",
+  "rev": 36
 }
