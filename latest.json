@@ -1,9 +1,9 @@
 {
-  "version": "0.1.28",
+  "version": "0.1.29",
   "min_supported_version": "0.1.0",
-  "mandatory": true,
-  "download_url": "https://github.com/pvalerii-kh/ViewSync/releases/download/v0.1.28/ViewSync-0.1.28.zip",
-  "sha256": "95f7f6c164f2e7fc2acd5c7f2e393680a058ad9409e477d7c84db1350384df51",
-  "notes": "Розклад: ліміт годин і скрінів завжди видно. Галочка скрінів рахує інтервал з поля, не старий 5 хв.",
-  "rev": 28
+  "mandatory": false,
+  "download_url": "https://github.com/pvalerii-kh/ViewSync/releases/download/v0.1.29/ViewSync-0.1.29.zip",
+  "sha256": "19392e2b2664b4094122750c1db5fb9bf8392973cb905b8371a9d07cc133e35c",
+  "notes": "Кабінет: години в іграх без подвійного рахунку. Події без вкладки «Важливі». Оновлення: без попапа «версія не підтримується», сповіщення в Telegram. Налаштування ПК: тумблери як у кабінеті.",
+  "rev": 29
 }
