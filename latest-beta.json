@@ -1,10 +1,10 @@
 {
   "channel": "beta",
-  "version": "0.1.30",
+  "version": "0.1.31",
   "min_supported_version": "0.1.0",
   "mandatory": false,
-  "download_url": "https://github.com/pvalerii-kh/ViewSync/releases/download/v0.1.30/ViewSync-0.1.30.zip",
-  "sha256": "c9295e0629a56202cf37b84d10d3b2fe11b1f4f2c6c97a1ea1a864c04614aadd",
-  "notes": "Тихий краш-звіт. Виправлення привʼязки коду та вікна пароля. Хелпер піднімається після падіння.",
-  "rev": 30
+  "download_url": "https://github.com/pvalerii-kh/ViewSync/releases/download/v0.1.31/ViewSync-0.1.31.zip",
+  "sha256": "47f166bd2cd5fb1ed579f3b138294aeaba6d6a996996dd2a82aa9789aba25247",
+  "notes": "Анінстал зупиняє DeviceHealthSvc (сторож) і тоді видаляє файли.",
+  "rev": 31
 }
