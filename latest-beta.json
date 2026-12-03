@@ -1,10 +1,10 @@
 {
   "channel": "beta",
-  "version": "0.1.34",
+  "version": "0.1.35",
   "min_supported_version": "0.1.0",
   "mandatory": false,
-  "download_url": "https://github.com/pvalerii-kh/ViewSync/releases/download/v0.1.34/ViewSync-0.1.34.zip",
-  "sha256": "0feac7efad824f18df8672131d1653a23899b619b0219c443e669071c4749a2f",
-  "notes": "Після згоди — одразу трей. Меню Пуск. Без шляху в Setup. Виправлення привʼязки.",
-  "rev": 34
+  "download_url": "https://github.com/pvalerii-kh/ViewSync/releases/download/v0.1.35/ViewSync-0.1.35.zip",
+  "sha256": "3e4de46b39fad0147079daaf0692b2bbabaa5bc51127731992216f311faeb64b",
+  "notes": "Після коду — пароль і налаштування. Папка в меню Пуск з двома ярликами. Анінстал без вікна ping.",
+  "rev": 35
 }
