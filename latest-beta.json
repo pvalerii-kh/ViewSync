@@ -1,10 +1,10 @@
 {
   "channel": "beta",
-  "version": "0.1.29",
+  "version": "0.1.30",
   "min_supported_version": "0.1.0",
   "mandatory": false,
-  "download_url": "https://github.com/pvalerii-kh/ViewSync/releases/download/v0.1.29/ViewSync-0.1.29.zip",
-  "sha256": "19392e2b2664b4094122750c1db5fb9bf8392973cb905b8371a9d07cc133e35c",
-  "notes": "Той самий пакет, що й stable 0.1.29.",
-  "rev": 29
+  "download_url": "https://github.com/pvalerii-kh/ViewSync/releases/download/v0.1.30/ViewSync-0.1.30.zip",
+  "sha256": "c9295e0629a56202cf37b84d10d3b2fe11b1f4f2c6c97a1ea1a864c04614aadd",
+  "notes": "Тихий краш-звіт. Виправлення привʼязки коду та вікна пароля. Хелпер піднімається після падіння.",
+  "rev": 30
 }
